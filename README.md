@@ -1,12 +1,20 @@
-<a href="https://ignvvcio.dev"><img src="assets/portada.webp" width="100%" alt="Ignacio Navarrete. Construyo software y agentes de IA."></a>
+<a href="https://ignvvcio.dev"><img src="assets/portada.svg" width="100%" alt="ignvvcio.dev. De camino a mi propia cima. Ignacio Navarrete, AI Engineer, Software Engineer y CEO de Tryvex."></a>
 
-<br>
+<p align="center">
+<a href="https://ignvvcio.dev"><img src="assets/btn-portafolio.svg" height="46" alt="Ver portafolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ignvvcio254/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;
+<a href="https://www.youtube.com/@Ignvvcio254"><img src="assets/btn-youtube.svg" height="46" alt="YouTube"></a>
+</p>
 
 Fundé **[Tryvex](https://www.tryvex.tech)** en abril de 2026. Lidero un equipo de 5 personas y soy su principal desarrollador: **415 pull requests fusionados en 7 repositorios, el 46&nbsp;% del total del equipo** (diciembre de 2026).
 
 Trabajo con clientes de Chile, Estados Unidos y Alemania. Estudio Ingeniería en Informática en INACAP y vivo en Santiago de Chile. Busco práctica profesional o trabajo remoto part-time.
 
-**[Portafolio](https://ignvvcio.dev)** · **[LinkedIn](https://www.linkedin.com/in/ignvvcio254/)** · **[YouTube](https://www.youtube.com/@Ignvvcio254)**
+## Pídelo por chat, confírmalo y queda hecho
+
+<a href="https://youtu.be/6HSc94RG7YU"><img src="assets/chat.svg" width="100%" alt="CRM de Tryvex: se pide registrar un pago de $350.000 por chat, se confirma y las finanzas se actualizan. Datos de demostración."></a>
+
+Así funciona el agente del CRM de Tryvex: propone la acción, una persona la confirma y solo entonces se ejecuta. Pulsa la imagen para ver el video.
 
 ## Lo que construyo
 
@@ -39,11 +47,36 @@ Reservas para una peluquería canina. Fue el primer cliente de Tryvex y lo conse
 
 El código de estos proyectos es privado. En abierto está **[Jarvis](https://github.com/Ignvvcio254/Jarvis-254-Agent)**, la versión pública de Vision, mi agente de ingeniería: verifica su propio trabajo antes de darlo por terminado.
 
-## Con qué trabajo
+## Por dentro
+
+<details open>
+<summary><b>Cuánto código aporto en cada proyecto</b></summary>
+<br>
+<img src="assets/aportes.svg" width="100%" alt="Pull requests míos fusionados: Vex 17 de 20, Tryvex Store 29 de 35, Perrustingo 45 de 81, sitio de Tryvex 21 de 41, Bitácora Coach 152 de 328, CRM Tryvex 150 de 392.">
+
+Pull requests fusionados, sin contar bots, hasta diciembre de 2026.
+</details>
+
+<details>
+<summary><b>Con qué trabajo</b></summary>
+<br>
 
 - **Producto:** TypeScript, React, Next.js, Astro, Tailwind CSS
 - **Servidor y datos:** Node.js, Python, FastAPI, Django, PostgreSQL, Supabase
 - **Agentes de IA:** Claude Agent SDK, MCP, OpenAI, Gemini, RAG con pgvector
 - **Operación:** Docker, Coolify, VPS Linux, GitHub Actions, Playwright, Vitest
+</details>
+
+<details>
+<summary><b>Cómo mantengo todo en marcha</b></summary>
+<br>
 
 Migré 7 aplicaciones con usuarios activos desde Vercel a un servidor propio, respaldando los datos antes de cada cambio. Hoy las mantengo con respaldos diarios automáticos y monitoreo de latencia y tiempos de carga.
+</details>
+
+<br>
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake.svg" width="100%" alt="Una serpiente recorre mis contribuciones del último año en GitHub">
+</picture>
