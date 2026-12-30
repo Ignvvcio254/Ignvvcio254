@@ -14,18 +14,62 @@ Trabajo con clientes de Chile, Estados Unidos y Alemania. Estudio Ingeniería en
 
 ## Con qué trabajo
 
+**Inteligencia artificial**
+
 <p>
-<img src="assets/t-typescript.svg" height="40" alt="TypeScript">
-<img src="assets/t-react.svg" height="40" alt="React">
-<img src="assets/t-nextjs.svg" height="40" alt="Next.js">
-<img src="assets/t-tailwind.svg" height="40" alt="Tailwind CSS">
-<img src="assets/t-python.svg" height="40" alt="Python">
-<img src="assets/t-supabase.svg" height="40" alt="Supabase">
-<img src="assets/t-docker.svg" height="40" alt="Docker">
-<img src="assets/t-claude.svg" height="40" alt="Claude">
-<img src="assets/t-openai.svg" height="40" alt="OpenAI">
-<img src="assets/t-gemini.svg" height="40" alt="Gemini">
+<img src="assets/t-claude.svg" height="38" alt="Claude">
+<img src="assets/t-openai.svg" height="38" alt="OpenAI">
+<img src="assets/t-googlegemini.svg" height="38" alt="Gemini">
+<img src="assets/t-ollama.svg" height="38" alt="Ollama">
+<img src="assets/t-modelcontextprotocol.svg" height="38" alt="MCP">
 </p>
+
+**Frontend**
+
+<p>
+<img src="assets/t-typescript.svg" height="38" alt="TypeScript">
+<img src="assets/t-javascript.svg" height="38" alt="JavaScript">
+<img src="assets/t-react.svg" height="38" alt="React">
+<img src="assets/t-nextdotjs.svg" height="38" alt="Next.js">
+<img src="assets/t-astro.svg" height="38" alt="Astro">
+<img src="assets/t-angular.svg" height="38" alt="Angular">
+<img src="assets/t-tailwindcss.svg" height="38" alt="Tailwind CSS">
+<img src="assets/t-html5.svg" height="38" alt="HTML">
+<img src="assets/t-css.svg" height="38" alt="CSS">
+<img src="assets/t-shadcnui.svg" height="38" alt="shadcn/ui">
+<img src="assets/t-threedotjs.svg" height="38" alt="Three.js">
+<img src="assets/t-gsap.svg" height="38" alt="GSAP">
+<img src="assets/t-vite.svg" height="38" alt="Vite">
+</p>
+
+**Backend y datos**
+
+<p>
+<img src="assets/t-nodedotjs.svg" height="38" alt="Node.js">
+<img src="assets/t-python.svg" height="38" alt="Python">
+<img src="assets/t-fastapi.svg" height="38" alt="FastAPI">
+<img src="assets/t-django.svg" height="38" alt="Django">
+<img src="assets/t-supabase.svg" height="38" alt="Supabase">
+<img src="assets/t-postgresql.svg" height="38" alt="PostgreSQL">
+<img src="assets/t-mongodb.svg" height="38" alt="MongoDB">
+<img src="assets/t-zod.svg" height="38" alt="Zod">
+</p>
+
+**Infraestructura y calidad**
+
+<p>
+<img src="assets/t-docker.svg" height="38" alt="Docker">
+<img src="assets/t-coolify.svg" height="38" alt="Coolify">
+<img src="assets/t-linux.svg" height="38" alt="Linux">
+<img src="assets/t-vercel.svg" height="38" alt="Vercel">
+<img src="assets/t-cloudflare.svg" height="38" alt="Cloudflare">
+<img src="assets/t-git.svg" height="38" alt="Git">
+<img src="assets/t-github.svg" height="38" alt="GitHub">
+<img src="assets/t-githubactions.svg" height="38" alt="GitHub Actions">
+<img src="assets/t-vitest.svg" height="38" alt="Vitest">
+</p>
+
+Es lo que más uso, y me adapto al stack de cada proyecto.
 
 ## Pídelo por chat, confírmalo y queda hecho
 
