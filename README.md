@@ -45,7 +45,7 @@ Reservas para una peluquería canina. Fue el primer cliente de Tryvex y lo conse
 </tr>
 </table>
 
-El código de estos proyectos es privado. En abierto está **[Jarvis](https://github.com/Ignvvcio254/Jarvis-254-Agent)**, la versión pública de Vision, mi agente de ingeniería: verifica su propio trabajo antes de darlo por terminado.
+El código de estos proyectos es privado. En abierto está **[Jarvis](https://github.com/ignvvcio-dev/Jarvis-254-Agent)**, la versión pública de Vision, mi agente de ingeniería: verifica su propio trabajo antes de darlo por terminado.
 
 ## Por dentro
 
@@ -77,6 +77,6 @@ Migré 7 aplicaciones con usuarios activos desde Vercel a un servidor propio, re
 <br>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake-dark.svg">
-<img src="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake.svg" width="100%" alt="Una serpiente recorre mis contribuciones del último año en GitHub">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ignvvcio-dev/ignvvcio-dev/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/ignvvcio-dev/ignvvcio-dev/output/github-contribution-grid-snake.svg" width="100%" alt="Una serpiente recorre mis contribuciones del último año en GitHub">
 </picture>
