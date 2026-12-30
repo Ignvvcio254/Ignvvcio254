@@ -12,6 +12,21 @@ Fundé **[Tryvex](https://www.tryvex.tech)** en abril de 2026. Lidero un equipo 
 
 Trabajo con clientes de Chile, Estados Unidos y Alemania. Estudio Ingeniería en Informática en INACAP y vivo en Santiago de Chile. Busco práctica profesional o trabajo remoto part-time.
 
+## Con qué trabajo
+
+<p>
+<img src="assets/t-typescript.svg" height="40" alt="TypeScript">
+<img src="assets/t-react.svg" height="40" alt="React">
+<img src="assets/t-nextjs.svg" height="40" alt="Next.js">
+<img src="assets/t-tailwind.svg" height="40" alt="Tailwind CSS">
+<img src="assets/t-python.svg" height="40" alt="Python">
+<img src="assets/t-supabase.svg" height="40" alt="Supabase">
+<img src="assets/t-docker.svg" height="40" alt="Docker">
+<img src="assets/t-claude.svg" height="40" alt="Claude">
+<img src="assets/t-openai.svg" height="40" alt="OpenAI">
+<img src="assets/t-gemini.svg" height="40" alt="Gemini">
+</p>
+
 ## Pídelo por chat, confírmalo y queda hecho
 
 <a href="https://youtu.be/6HSc94RG7YU"><img src="assets/chat.svg" width="100%" alt="CRM de Tryvex: se pide registrar un pago de $350.000 por chat, se confirma y las finanzas se actualizan. Datos de demostración."></a>
@@ -59,16 +74,6 @@ El código de estos proyectos es privado. En abierto está **[Jarvis](https://gi
 <img src="assets/aportes.svg" width="100%" alt="Pull requests míos fusionados: Vex 17 de 20, Tryvex Store 29 de 35, Perrustingo 45 de 81, sitio de Tryvex 21 de 41, Bitácora Coach 152 de 328, CRM Tryvex 150 de 392.">
 
 Pull requests fusionados, sin contar bots, hasta diciembre de 2026.
-</details>
-
-<details>
-<summary><b>Con qué trabajo</b></summary>
-<br>
-
-- **Producto:** TypeScript, React, Next.js, Astro, Tailwind CSS
-- **Servidor y datos:** Node.js, Python, FastAPI, Django, PostgreSQL, Supabase
-- **Agentes de IA:** Claude Agent SDK, MCP, OpenAI, Gemini, RAG con pgvector
-- **Operación:** Docker, Coolify, VPS Linux, GitHub Actions, Playwright, Vitest
 </details>
 
 <details>
