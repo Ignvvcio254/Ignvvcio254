@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: Platane/snk@v3
         with:
-          github_user_name: Ignvvcio254
+          github_user_name: ignvvcio-dev
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#2F5BFF&color_dots=#ebedf0,#ffe2ad,#ffc66b,#f08a3c,#c8431c
             dist/github-contribution-grid-snake-dark.svg?color_snake=#7C97FF&color_dots=#16161a,#4a2413,#96401d,#e0713a,#ffc66b
