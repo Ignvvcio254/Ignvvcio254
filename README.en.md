@@ -1,6 +1,6 @@
 <p align="right"><a href="https://github.com/ignvvcio-dev"><img src="assets/idioma-en.svg" height="38" alt="Language: English. Click for Spanish"></a></p>
 
-<a href="https://ignvvcio.dev/en/"><img src="assets/portada-en.svg" width="100%" alt="ignvvcio.dev. On the way to my own summit. Ignacio Navarrete, AI Engineer, Software Engineer and CEO of Tryvex."></a>
+<a href="https://ignvvcio.dev/en/"><img src="assets/marca.svg" width="100%" alt="IGNVVCIO.dev, the brand of Ignacio Navarrete"></a>
 
 <p align="center">
 <a href="https://ignvvcio.dev/en/"><img src="assets/btn-portafolio-en.svg" height="46" alt="View portfolio"></a>&nbsp;
@@ -48,6 +48,8 @@ Bookings for a dog grooming salon. It was Tryvex’s first client, and I brought
 </table>
 
 The code for these projects is private. Open source: **[Jarvis](https://github.com/ignvvcio-dev/Jarvis-254-Agent)**, the public version of Vision, my engineering agent. It verifies its own work before calling it done.
+
+<a href="https://ignvvcio.dev/en/"><img src="assets/portada-en.svg" width="100%" alt="ignvvcio.dev. On the way to my own summit. Ignacio Navarrete, AI Engineer, Software Engineer and CEO of Tryvex."></a>
 
 ## Under the hood
 
