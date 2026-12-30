@@ -1,155 +1,82 @@
-<div align="center">
-  <img src="https://i.postimg.cc/dt0n8tXT/1757723929816.jpg" width="100%" alt="Banner" />
-</div>
+<a href="https://ignvvcio.dev"><img src="assets/portada.svg" width="100%" alt="ignvvcio.dev. De camino a mi propia cima. Ignacio Navarrete, AI Engineer, Software Engineer y CEO de Tryvex."></a>
 
-<h1 align="center">Hi 👋, I'm Ignvvcio254</h1>
-<h3 align="center">Full Stack Developer • Obsesivamente dedicado</h3>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=64B5F6&center=true&vCenter=true&width=435&lines=Building+digital+experiences;Always+learning%2C+always+coding;React+%7C+Angular+%7C+Node.js+%7C+Python" alt="Typing SVG" />
-</div>
-
----
-
-## 🚀 About Me
-
-```javascript
-const ignvvcio = {
-    role: "Full Stack Developer",
-    location: "Santiago, Chile",
-    code: ["JavaScript", "TypeScript", "Python"],
-    askMeAbout: ["Web Development", "Cloud Architecture", "Mobile Apps"],
-    technologies: {
-        frontend: ["React", "Angular", "Astro", "TailwindCSS"],
-        backend: ["Node.js", "FastAPI", "Django", ".NET"],
-        databases: ["MongoDB", "PostgreSQL", "MySQL"],
-        cloud: ["AWS", "Docker", "Supabase"],
-        tools: ["Git", "VS Code", "Figma", "Linux"]
-    },
-    currentFocus: "Building scalable web applications",
-    funFact: "I debug code in my dreams 🛠️"
-};
-```
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend Development
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,angular,typescript,javascript,html,css,tailwind,astro" />
+<p align="center">
+<a href="https://ignvvcio.dev"><img src="assets/btn-portafolio.svg" height="46" alt="Ver portafolio"></a>&nbsp;
+<a href="https://www.linkedin.com/in/ignvvcio254/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;
+<a href="https://www.youtube.com/@Ignvvcio254"><img src="assets/btn-youtube.svg" height="46" alt="YouTube"></a>
 </p>
 
-### Backend Development  
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,python,fastapi,django,flask,dotnet" />
-</p>
+Fundé **[Tryvex](https://www.tryvex.tech)** en abril de 2026. Lidero un equipo de 5 personas y soy su principal desarrollador: **415 pull requests fusionados en 7 repositorios, el 46&nbsp;% del total del equipo** (diciembre de 2026).
 
-### Databases
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql" />
-</p>
+Trabajo con clientes de Chile, Estados Unidos y Alemania. Estudio Ingeniería en Informática en INACAP y vivo en Santiago de Chile. Busco práctica profesional o trabajo remoto part-time.
 
-### Cloud & Infrastructure
-<p align="left">
-<img src="https://skillicons.dev/icons?i=aws,docker,supabase,nginx" />
-</p>
+## Pídelo por chat, confírmalo y queda hecho
 
-### Development Tools
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,linux,vscode,figma,androidstudio,discord" />
-</p>
+<a href="https://youtu.be/6HSc94RG7YU"><img src="assets/chat.svg" width="100%" alt="CRM de Tryvex: se pide registrar un pago de $350.000 por chat, se confirma y las finanzas se actualizan. Datos de demostración."></a>
 
----
+Así funciona el agente del CRM de Tryvex: propone la acción, una persona la confirma y solo entonces se ejecuta. Pulsa la imagen para ver el video.
 
-## 📊 GitHub Stats
+## Lo que construyo
 
-<div align="center">
 <table>
 <tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=Ignvvcio254&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=64B5F6&icon_color=64B5F6&text_color=FFFFFF&count_private=true" alt="GitHub Stats" width="400" />
+<td width="50%" valign="top">
+<a href="https://youtu.be/6HSc94RG7YU"><img src="assets/crm.webp" width="100%" alt="Vista de finanzas del CRM de Tryvex"></a>
+<h3>CRM Tryvex</h3>
+Clientes, finanzas y agenda, con un agente de IA que actúa según los permisos de quien le habla. <a href="https://youtu.be/6HSc94RG7YU">Ver en video</a>
 </td>
-<td>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ignvvcio254&theme=tokyonight&hide_border=true&background=0D1117&stroke=64B5F6&ring=64B5F6&fire=FFB74D&currStreakLabel=FFFFFF" alt="GitHub Streak" width="400" />
+<td width="50%" valign="top">
+<a href="https://bitacora.tryvex.tech"><img src="assets/bitacora.webp" width="100%" alt="Página de inicio de Bitácora Coach"></a>
+<h3>Bitácora Coach</h3>
+Rutinas, planes de alimentación y progreso de cada alumno, para entrenadores. <a href="https://bitacora.tryvex.tech">Abrir</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://vex.tryvex.tech"><img src="assets/vex.webp" width="100%" alt="Página de inicio de Vex"></a>
+<h3>Vex</h3>
+Asistente que atiende, cotiza y agenda por WhatsApp, Instagram y sitio web. <a href="https://vex.tryvex.tech">Abrir</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://perrustingo.com"><img src="assets/perrustingo.webp" width="100%" alt="Página de inicio de Perrustingo"></a>
+<h3>Perrustingo</h3>
+Reservas para una peluquería canina. Fue el primer cliente de Tryvex y lo conseguí yo. <a href="https://perrustingo.com">Abrir</a>
 </td>
 </tr>
 </table>
-</div>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ignvvcio254&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=64B5F6&text_color=FFFFFF&langs_count=8" alt="Top Languages" />
-</div>
+El código de estos proyectos es privado. En abierto está **[Jarvis](https://github.com/Ignvvcio254/Jarvis-254-Agent)**, la versión pública de Vision, mi agente de ingeniería: verifica su propio trabajo antes de darlo por terminado.
 
----
+## Por dentro
 
-## 🌟 Featured Project
+<details open>
+<summary><b>Cuánto código aporto en cada proyecto</b></summary>
+<br>
+<img src="assets/aportes.svg" width="100%" alt="Pull requests míos fusionados: Vex 17 de 20, Tryvex Store 29 de 35, Perrustingo 45 de 81, sitio de Tryvex 21 de 41, Bitácora Coach 152 de 328, CRM Tryvex 150 de 392.">
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="50%">
+Pull requests fusionados, sin contar bots, hasta diciembre de 2026.
+</details>
 
-### Portfolio 2.0 IN PROGRESS
-*Modern web portfolio built with cutting-edge technologies*
+<details>
+<summary><b>Con qué trabajo</b></summary>
+<br>
 
-**Tech Stack:** Astro • TypeScript • TailwindCSS  
-**Features:** Dark Mode • Responsive Design • Optimized Performance
+- **Producto:** TypeScript, React, Next.js, Astro, Tailwind CSS
+- **Servidor y datos:** Node.js, Python, FastAPI, Django, PostgreSQL, Supabase
+- **Agentes de IA:** Claude Agent SDK, MCP, OpenAI, Gemini, RAG con pgvector
+- **Operación:** Docker, Coolify, VPS Linux, GitHub Actions, Playwright, Vitest
+</details>
 
-</td>
-<td align="center" width="50%">
+<details>
+<summary><b>Cómo mantengo todo en marcha</b></summary>
+<br>
 
-[![Portfolio Preview](https://i.ibb.co/KxsYqmRY/Captura-de-pantalla-2025-09-12-195727.png)](https://portafolio-254.vercel.app/)
+Migré 7 aplicaciones con usuarios activos desde Vercel a un servidor propio, respaldando los datos antes de cada cambio. Hoy las mantengo con respaldos diarios automáticos y monitoreo de latencia y tiempos de carga.
+</details>
 
-[🌐 Live Demo](https://portafolio-254.vercel.app/) • [📁 Repository](https://github.com/Ignvvcio254)
-
-</td>
-</tr>
-</table>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  
-**Watch my contribution graph get eaten by the snake**
+<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake.svg">
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake.svg">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake-dark.svg">
+<img src="https://raw.githubusercontent.com/Ignvvcio254/Ignvvcio254/output/github-contribution-grid-snake.svg" width="100%" alt="Una serpiente recorre mis contribuciones del último año en GitHub">
 </picture>
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ignvvcio254&bg_color=0d1117&color=64b5f6&line=64b5f6&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://portafolio-254.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignacio-navarrete-223b9b336/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ignvvvcio254/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ignacio.andres.navarrete.silva@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ignvvcio254)
-
-</div>
-
----
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=Ignvvcio254&color=64B5F6&style=for-the-badge&label=Profile+Views" alt="Profile views" />
-
-**⭐ From [Ignvvcio254](https://github.com/Ignvvcio254) with 💙**
-</div>
