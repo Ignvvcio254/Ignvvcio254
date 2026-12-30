@@ -1,6 +1,6 @@
 <p align="right"><a href="https://github.com/ignvvcio-dev/ignvvcio-dev/blob/main/README.en.md"><img src="assets/idioma-es.svg" height="38" alt="Idioma: español. Pulsa para verlo en inglés"></a></p>
 
-<a href="https://ignvvcio.dev"><img src="assets/portada.svg" width="100%" alt="ignvvcio.dev. De camino a mi propia cima. Ignacio Navarrete, AI Engineer, Software Engineer y CEO de Tryvex."></a>
+<a href="https://ignvvcio.dev"><img src="assets/marca.svg" width="100%" alt="IGNVVCIO.dev, la marca de Ignacio Navarrete"></a>
 
 <p align="center">
 <a href="https://ignvvcio.dev"><img src="assets/btn-portafolio.svg" height="46" alt="Ver portafolio"></a>&nbsp;
@@ -48,6 +48,8 @@ Reservas para una peluquería canina. Fue el primer cliente de Tryvex y lo conse
 </table>
 
 El código de estos proyectos es privado. En abierto está **[Jarvis](https://github.com/ignvvcio-dev/Jarvis-254-Agent)**, la versión pública de Vision, mi agente de ingeniería: verifica su propio trabajo antes de darlo por terminado.
+
+<a href="https://ignvvcio.dev"><img src="assets/portada.svg" width="100%" alt="ignvvcio.dev. De camino a mi propia cima. Ignacio Navarrete, AI Engineer, Software Engineer y CEO de Tryvex."></a>
 
 ## Por dentro
 
