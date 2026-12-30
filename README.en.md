@@ -12,6 +12,21 @@ I founded **[Tryvex](https://www.tryvex.tech)** in April 2026. I lead a team of 
 
 I work with clients in Chile, the United States and Germany. I study Computer Engineering at INACAP and live in Santiago, Chile. I am looking for an internship or part-time remote work.
 
+## What I work with
+
+<p>
+<img src="assets/t-typescript.svg" height="40" alt="TypeScript">
+<img src="assets/t-react.svg" height="40" alt="React">
+<img src="assets/t-nextjs.svg" height="40" alt="Next.js">
+<img src="assets/t-tailwind.svg" height="40" alt="Tailwind CSS">
+<img src="assets/t-python.svg" height="40" alt="Python">
+<img src="assets/t-supabase.svg" height="40" alt="Supabase">
+<img src="assets/t-docker.svg" height="40" alt="Docker">
+<img src="assets/t-claude.svg" height="40" alt="Claude">
+<img src="assets/t-openai.svg" height="40" alt="OpenAI">
+<img src="assets/t-gemini.svg" height="40" alt="Gemini">
+</p>
+
 ## Ask in chat, confirm, done
 
 <a href="https://youtu.be/6HSc94RG7YU"><img src="assets/chat-en.svg" width="100%" alt="Tryvex CRM: a $350.000 payment is requested in chat, confirmed, and the finances update. Demo data."></a>
@@ -59,16 +74,6 @@ The code for these projects is private. Open source: **[Jarvis](https://github.c
 <img src="assets/aportes-en.svg" width="100%" alt="My merged pull requests: Vex 17 of 20, Tryvex Store 29 of 35, Perrustingo 45 of 81, Tryvex website 21 of 41, Bitácora Coach 152 of 328, Tryvex CRM 150 of 392.">
 
 Merged pull requests, excluding bots, as of December 2026.
-</details>
-
-<details>
-<summary><b>What I work with</b></summary>
-<br>
-
-- **Product:** TypeScript, React, Next.js, Astro, Tailwind CSS
-- **Server and data:** Node.js, Python, FastAPI, Django, PostgreSQL, Supabase
-- **AI agents:** Claude Agent SDK, MCP, OpenAI, Gemini, RAG with pgvector
-- **Operations:** Docker, Coolify, VPS Linux, GitHub Actions, Playwright, Vitest
 </details>
 
 <details>
